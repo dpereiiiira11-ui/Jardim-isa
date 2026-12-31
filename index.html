@@ -47,12 +47,12 @@ td{border-bottom:1px solid var(--linha);padding:8px}
 <img class="canto br" src="https://jardim-da-isabel.vercel.app/assets/fbr.webp" alt="" onerror="this.remove()">
 <section id="convite">
   <p class="topo">Salve essa data</p>
-  <div class="moldura"><img class="foto" src="foto.jpg" alt="Isabel"></div>
+  <div class="moldura"><img class="foto" src="data:image/jpeg;base64,PHOTO_BASE64" alt="Isabel"></div>
   <h1>Isabel</h1>
   <p>Nossa florzinha vai completar 1 ano!</p>
   <p class="data">23 de janeiro de 2027</p>
   <p><em>“Por esta criança orava eu.”</em><br><small>1 Samuel 1:27</small></p>
-    <a class="botao" href="#confirmar" target="_blank">Confirmar presença</a>
+    <a class="botao" href="#confirmar">Confirmar presença</a>
 </section>
 
 <section id="confirmar" hidden>
@@ -90,8 +90,8 @@ td{border-bottom:1px solid var(--linha);padding:8px}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // PREENCHA com os dados do seu projeto Supabase
-const URL_SUPABASE = 'COLE_A_PROJECT_URL';
-const CHAVE_ANON = 'COLE_A_CHAVE_ANON';
+const URL_SUPABASE = 'https://jzuqxdslyqtmcslynpel.supabase.co';
+const CHAVE_ANON = 'sb_publishable_pEioi-hRIp_93Wcm70ryEQ_aI-67zUB';
 
 const $ = id => document.getElementById(id);
 const admin = location.hash === '#admin';
